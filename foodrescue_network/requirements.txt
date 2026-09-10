@@ -1,0 +1,17 @@
+# --- Phase 1: Flask Foundation ---
+Flask==3.0.3
+python-dotenv==1.0.1
+
+# --- Phase 2: PostgreSQL Database Layer ---
+Flask-SQLAlchemy==3.1.1
+Flask-Migrate==4.0.7
+psycopg2-binary==2.9.9
+
+# --- Phase 3: Authentication ---
+PyJWT==2.9.0
+bcrypt==4.2.0
+
+# --- Will be added in later phases (kept here as a preview/roadmap) ---
+# marshmallow        # Phase 4+ — request/response validation schemas
+# pytest             # Phase 12 — automated testing
+# pytest-flask       # Phase 12 — automated testing

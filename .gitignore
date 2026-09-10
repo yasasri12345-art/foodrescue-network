@@ -1,0 +1,26 @@
+# Environment / secrets
+foodrescue_network/.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Uploaded files (user content should not be committed)
+foodrescue_network/uploads/*
+!foodrescue_network/uploads/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
